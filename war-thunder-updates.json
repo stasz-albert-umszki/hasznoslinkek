@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-11-20T17:58:10+00:00",
+  "updatedAt": "2026-11-23T19:26:19+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1923",
+      "title": "Update 2.61.0.37",
+      "date": "23 November 2026",
+      "description": "· An exploit in the custom Battle Ratings mechanic that made it possible to gain access to high BR weaponry after loading into a battle and conducting a series of intended actions has been fixed. Players who took advantage of the bug have received temporary bans based on the number of battles in which they exploited it. If the bug was exploited in squadron battles, the exploiters’ personal squadron rating has been reset. The exact number of affected players will be disclosed in the next Fair Pla"
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1922",
       "title": "Update 2.61.0.33",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.20",
       "date": "16 November 2026",
       "description": "Z-10ME, Ka-52, A-10C, AH-1W (all variants) — the minimum closing speed for a threat to be detected by the MAWS has been reduced from 200 m/s to 80 m/s."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1917",
-      "title": "Update 2.61.0.17",
-      "date": "13 November 2026",
-      "description": "A bug that sometimes caused the game startup after logging in to take much more time than usual has been fixed."
     }
   ]
 }
