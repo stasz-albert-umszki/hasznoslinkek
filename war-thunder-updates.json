@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-11-25T19:32:16+00:00",
+  "updatedAt": "2026-12-01T20:53:12+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1925",
+      "title": "Update 2.61.0.55",
+      "date": "1 December 2026",
+      "description": "An issue where barrel-launched ATGMs could pass through obstacles if fired while positioned right up against them has been fixed."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1924",
       "title": "Update 2.61.0.42",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.26",
       "date": "18 November 2026",
       "description": "Bf 109 F-4 — a bug that caused some of the cockpit elements to shift or disappear, some instruments to stop working and the glazing to change color has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1919",
-      "title": "Update 2.61.0.24",
-      "date": "17 November 2026",
-      "description": "A bug that made it impossible to be matched into an “Assault. Ground Arcade” battle when having a 13.7 vehicle lineup has been fixed."
     }
   ]
 }
