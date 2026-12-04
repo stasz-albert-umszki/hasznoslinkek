@@ -1,12 +1,12 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-04T09:53:32+00:00",
+  "updatedAt": "2026-12-04T18:54:24+00:00",
   "entries": [
     {
       "url": "https://warthunder.com/en/game/changelog/current/1926",
       "title": "Update 2.61.0.63",
       "date": "4 December 2026",
-      "description": "The size parameters of depth charges have been corrected, they now sink faster."
+      "description": "A bug that caused numerous issues with the controls including input delays and no input at all has been fixed."
     },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1925",
