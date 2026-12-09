@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-04T18:54:24+00:00",
+  "updatedAt": "2026-12-09T20:34:04+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1927",
+      "title": "Update 2.61.0.67",
+      "date": "9 December 2026",
+      "description": "A bug that caused a major performance drop on minimal graphics settings (with old videocard support enabled, Ultra Low Quality) when looking down the tank sights and zooming onto the foliage has been fixed."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1926",
       "title": "Update 2.61.0.63",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.33",
       "date": "20 November 2026",
       "description": "A shader compilation progress indicator has been added to the hangar."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1921",
-      "title": "Server Update 19.11.2026",
-      "date": "19 November 2026",
-      "description": "Su-39 — a bug where radar pod emissions were not detected by other players' RWR has been fixed."
     }
   ]
 }
