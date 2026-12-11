@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-09T20:34:04+00:00",
+  "updatedAt": "2026-12-11T02:50:39+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1928",
+      "title": "Update 2.61.0.69",
+      "date": "10 December 2026",
+      "description": "A bug that caused a black screen to appear in the console version of the game right after launch has been fixed."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1927",
       "title": "Update 2.61.0.67",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.37",
       "date": "23 November 2026",
       "description": "Added the Kelvin wake (wedge) left behind by ships on Medium water quality settings and above."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1922",
-      "title": "Update 2.61.0.33",
-      "date": "20 November 2026",
-      "description": "A shader compilation progress indicator has been added to the hangar."
     }
   ]
 }
