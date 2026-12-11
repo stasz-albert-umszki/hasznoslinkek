@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-11T02:50:39+00:00",
+  "updatedAt": "2026-12-11T19:18:04+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1929",
+      "title": "Console Update 2.61.0.69",
+      "date": "11 December 2026",
+      "description": "A bug that prevented players who logged into the game between the releases of two server updates on 10th December 2026 from launching the game again has been fixed. We apologize for the inconvenience."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1928",
       "title": "Update 2.61.0.69",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.42",
       "date": "25 November 2026",
       "description": "DLSS Neural Rendering now uses a newer AI-model, which has better performance. The settings have been adjusted, the appearance of the final image has slightly changed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1923",
-      "title": "Update 2.61.0.37",
-      "date": "23 November 2026",
-      "description": "Added the Kelvin wake (wedge) left behind by ships on Medium water quality settings and above."
     }
   ]
 }
