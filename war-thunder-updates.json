@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-11T19:18:04+00:00",
+  "updatedAt": "2026-12-16T11:53:56+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1930",
+      "title": "War Thunder \"Spectre 35\" - Changelog",
+      "date": "16 December 2026",
+      "description": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!"
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1929",
       "title": "Console Update 2.61.0.69",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.55",
       "date": "1 December 2026",
       "description": "An issue where barrel-launched ATGMs could pass through obstacles if fired while positioned right up against them has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1924",
-      "title": "Update 2.61.0.42",
-      "date": "25 November 2026",
-      "description": "DLSS Neural Rendering now uses a newer AI-model, which has better performance. The settings have been adjusted, the appearance of the final image has slightly changed."
     }
   ]
 }
