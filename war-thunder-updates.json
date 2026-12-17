@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-16T11:53:56+00:00",
+  "updatedAt": "2026-12-17T15:19:10+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1931",
+      "title": "Update 2.63.0.15",
+      "date": "17 December 2026",
+      "description": "A bug that caused the destruction of a submarine to not be counted as an active action when calculating battle rewards has been fixed."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1930",
       "title": "War Thunder \"Spectre 35\" - Changelog",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.63",
       "date": "4 December 2026",
       "description": "A bug that caused numerous issues with the controls including input delays and no input at all has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1925",
-      "title": "Update 2.61.0.55",
-      "date": "1 December 2026",
-      "description": "An issue where barrel-launched ATGMs could pass through obstacles if fired while positioned right up against them has been fixed."
     }
   ]
 }
