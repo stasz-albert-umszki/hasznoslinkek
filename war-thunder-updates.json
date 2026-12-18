@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-17T15:19:10+00:00",
+  "updatedAt": "2026-12-18T15:55:07+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1932",
+      "title": "Update 2.63.0.21",
+      "date": "18 December 2026",
+      "description": "The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1931",
       "title": "Update 2.63.0.15",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.67",
       "date": "9 December 2026",
       "description": "A bug that caused a major performance drop on minimal graphics settings (with old videocard support enabled, Ultra Low Quality) when looking down the tank sights and zooming onto the foliage has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1926",
-      "title": "Update 2.61.0.63",
-      "date": "4 December 2026",
-      "description": "A bug that caused numerous issues with the controls including input delays and no input at all has been fixed."
     }
   ]
 }
