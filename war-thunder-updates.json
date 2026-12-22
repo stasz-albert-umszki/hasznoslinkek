@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-18T15:55:07+00:00",
+  "updatedAt": "2026-12-22T15:44:54+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1933",
+      "title": "Update 2.63.0.32",
+      "date": "22 December 2026",
+      "description": "When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1932",
       "title": "Update 2.63.0.21",
@@ -31,12 +37,6 @@
       "title": "Update 2.61.0.69",
       "date": "10 December 2026",
       "description": "A bug that caused a black screen to appear in the console version of the game right after launch has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1927",
-      "title": "Update 2.61.0.67",
-      "date": "9 December 2026",
-      "description": "A bug that caused a major performance drop on minimal graphics settings (with old videocard support enabled, Ultra Low Quality) when looking down the tank sights and zooming onto the foliage has been fixed."
     }
   ]
 }
