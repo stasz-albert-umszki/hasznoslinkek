@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-22T15:44:54+00:00",
+  "updatedAt": "2026-12-24T16:19:17+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1934",
+      "title": "Update 2.63.0.42",
+      "date": "24 December 2026",
+      "description": "A bug that could occasionally cause an aircraft to display a different weapon preset from the one selected when opening the secondary weapons menu in the hangar has been fixed."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1933",
       "title": "Update 2.63.0.32",
@@ -31,12 +37,6 @@
       "title": "Console Update 2.61.0.69",
       "date": "11 December 2026",
       "description": "A bug that prevented players who logged into the game between the releases of two server updates on 10th December 2026 from launching the game again has been fixed. We apologize for the inconvenience."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1928",
-      "title": "Update 2.61.0.69",
-      "date": "10 December 2026",
-      "description": "A bug that caused a black screen to appear in the console version of the game right after launch has been fixed."
     }
   ]
 }
