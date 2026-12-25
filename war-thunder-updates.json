@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-24T16:19:17+00:00",
+  "updatedAt": "2026-12-25T16:26:04+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1935",
+      "title": "Update 2.63.0.47",
+      "date": "25 December 2026",
+      "description": "The range at which pilots can detect ground vehicles has been increased. Detection range now depends less on the size of the target, allowing pilots to spot short-range SAM systems on the front line before entering their missile range. Detection ranges for ships and large structures remain unchanged. Detected targets remain marked for 15 seconds after being lost from sight."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1934",
       "title": "Update 2.63.0.42",
@@ -31,12 +37,6 @@
       "title": "War Thunder \"Spectre 35\" - Changelog",
       "date": "16 December 2026",
       "description": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!"
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1929",
-      "title": "Console Update 2.61.0.69",
-      "date": "11 December 2026",
-      "description": "A bug that prevented players who logged into the game between the releases of two server updates on 10th December 2026 from launching the game again has been fixed. We apologize for the inconvenience."
     }
   ]
 }
