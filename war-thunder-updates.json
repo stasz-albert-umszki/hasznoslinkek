@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-25T16:26:04+00:00",
+  "updatedAt": "2026-12-29T20:22:46+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1936",
+      "title": "Update 2.63.0.50",
+      "date": "29 December 2026",
+      "description": "P-47 (all variants except the N) — the yaw stability has been slightly increased."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1935",
       "title": "Update 2.63.0.47",
@@ -31,12 +37,6 @@
       "title": "Update 2.63.0.15",
       "date": "17 December 2026",
       "description": "A bug that caused the destruction of a submarine to not be counted as an active action when calculating battle rewards has been fixed."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1930",
-      "title": "War Thunder \"Spectre 35\" - Changelog",
-      "date": "16 December 2026",
-      "description": "Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively!"
     }
   ]
 }
