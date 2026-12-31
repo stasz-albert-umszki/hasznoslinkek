@@ -1,7 +1,13 @@
 {
   "source": "https://warthunder.com/en/game/changelog/",
-  "updatedAt": "2026-12-29T20:22:46+00:00",
+  "updatedAt": "2026-12-31T20:07:47+00:00",
   "entries": [
+    {
+      "url": "https://warthunder.com/en/game/changelog/current/1937",
+      "title": "Update 2.63.0.54",
+      "date": "31 December 2026",
+      "description": "J-35 — the PL-15 air-to-air missile has been added to the aircraft’s loadout. Up to six of these missiles can be carried in the internal weapons bays."
+    },
     {
       "url": "https://warthunder.com/en/game/changelog/current/1936",
       "title": "Update 2.63.0.50",
@@ -31,12 +37,6 @@
       "title": "Update 2.63.0.21",
       "date": "18 December 2026",
       "description": "The Battle Rating in Air Battles game modes has been increased from 15.0 to 15.3."
-    },
-    {
-      "url": "https://warthunder.com/en/game/changelog/current/1931",
-      "title": "Update 2.63.0.15",
-      "date": "17 December 2026",
-      "description": "A bug that caused the destruction of a submarine to not be counted as an active action when calculating battle rewards has been fixed."
     }
   ]
 }
